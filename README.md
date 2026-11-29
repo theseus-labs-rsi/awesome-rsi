@@ -7,7 +7,7 @@
 <strong>A taxonomy-first, auditable map of recursive self-improvement research.</strong>
 
 <p>
-  <a href="#paper-catalog"><img alt="Papers" src="https://img.shields.io/badge/papers-525-2563eb?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Papers" src="https://img.shields.io/badge/papers-565-2563eb?style=flat-square"></a>
   <a href="https://arxiv.org/abs/2609.11873"><img alt="Companion survey" src="https://img.shields.io/badge/Companion%20Survey-arXiv%3A2609.11873-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white"></a>
   <a href="#taxonomy-at-a-glance"><img alt="Taxonomy" src="https://img.shields.io/badge/taxonomy-L1--L5-7c3aed?style=flat-square"></a>
 </p>
@@ -59,7 +59,10 @@ Use this repository according to the question you are trying to answer. The full
 
 ## Latest Updates <sub><a href="#readme-top">↑ top</a></sub>
 
-This section logs material updates to this repository, including new source-verified research, industry coverage, and curation. It is editorially separate from the 525-paper taxonomy, so a release, project page, or repository update is never presented as a peer-reviewed paper by default.
+This section logs material updates to this repository, including new source-verified research, industry coverage, and curation. It is editorially separate from the 565-paper taxonomy, so a release, project page, or repository update is never presented as a peer-reviewed paper by default.
+
+1. **2026-11-29 — Recent self-improvement papers added:** Added [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117) to [L1](#1-l1---autonomy-over-improvement-execution) and [ELITE](https://arxiv.org/abs/2611.21056) to [L5](#5-l5---from-environmental-adaptation-to-meta-improvement), alongside 38 further independently screened papers on memory, skills, harness evolution and embodied agents, with classification boundaries noted in their entries.
+   ![](https://img.shields.io/badge/-Repository-475569) ![](https://img.shields.io/badge/-Research-2563eb)
 
 1. **2026-09-29 — Harness- and meta-level RSI papers added:** Added [Harness-Zero: Harness Distillation via Agent-as-Harness](https://arxiv.org/abs/2609.24974) ([code](https://github.com/metaevo-ai/harness-zero)) to [L2](#2-l2---autonomy-over-improvement-strategies) and [Meta Context Engineering via Agentic Skill Evolution](https://proceedings.mlr.press/v306/ye26g.html) ([arXiv](https://arxiv.org/abs/2601.21557), [code](https://github.com/metaevo-ai/meta-context-engineering)) to [L5](#5-l5---from-environmental-adaptation-to-meta-improvement) after checking their primary sources and classification boundaries.
    ![](https://img.shields.io/badge/-Repository-475569) ![](https://img.shields.io/badge/-Research-2563eb)
@@ -146,6 +149,14 @@ The full catalog is designed for reference, but these short routes provide a fas
 | **Study recursive meta-improvement** | Read [Darwin Gödel Machine](https://arxiv.org/abs/2505.22954) and [Gödel Agent](https://arxiv.org/abs/2410.04444), then browse [L5](#5-l5---from-environmental-adaptation-to-meta-improvement). |
 | **Compare agent self-improvement surveys** | Read this repository's [companion survey](https://arxiv.org/abs/2609.11873) alongside [*Self-Improvements in Modern Agentic Systems*](https://arxiv.org/abs/2607.13104), which organizes updates to model parameters and agent scaffolds. |
 
+### Evaluation and limitations of self-evolving agents
+
+These studies examine self-evolution rather than propose an additional cataloged improvement loop; they are not counted in the L1–L5 totals.
+
+- [Self-Evolving Agents Can Repair Failures but Struggle to Generalize from Them](https://arxiv.org/abs/2610.22984) studies failure-only evolution and finds a gap between repairing observed failures and generalizing to unseen tasks.
+- [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858) evaluates existing methods under shifting task streams and reports stability and interference problems.
+- [EvoLink-Bench](https://arxiv.org/abs/2611.34400) proposes long-horizon interdependent task streams for evaluating self-evolving agents.
+
 <a id="companion-survey"></a>
 
 ## Companion Survey <sub><a href="#readme-top">↑ top</a></sub>
@@ -160,7 +171,7 @@ The survey introduces the Headroom-Closed Index (HCI), develops the RSI roadmap 
 
 ## Scope and Relevance Decision <sub><a href="#readme-top">↑ top</a></sub>
 
-**The 491 baseline papers, 28 table-derived extensions, and six independently screened additions in this collection are retained as RSI-related under the L1-L5 taxonomy.** The taxonomy intentionally includes bounded forms and precursors:
+**The 491 baseline papers, 28 table-derived extensions, and 46 independently screened additions in this collection are retained as RSI-related under the L1-L5 taxonomy.** The taxonomy intentionally includes bounded forms and precursors:
 
 - **L1 - Autonomy over Improvement Execution:** the system executes a human-defined improvement procedure, and its accepted results persist into later tasks or rounds.
 - **L2 - Autonomy over Improvement Strategies:** the system chooses how to improve a specified target, while the objective, evaluation criterion, or acceptance rule remains external.
@@ -213,11 +224,11 @@ Blue, purple, orange, green, and red encode L1 through L5. Target colors disting
 
 | Level | Papers | Interpretation |
 | --- | ---: | --- |
-| L1 | 220 | Autonomy over improvement execution. |
-| L2 | 161 | Autonomy over improvement strategies. |
-| L3 | 65 | Autonomy over future learning experience. |
-| L4 | 45 | Autonomy in deployment and environmental adaptation. |
-| L5 | 34 | From environmental adaptation to meta-improvement. |
+| L1 | 225 | Autonomy over improvement execution. |
+| L2 | 185 | Autonomy over improvement strategies. |
+| L3 | 68 | Autonomy over future learning experience. |
+| L4 | 50 | Autonomy in deployment and environmental adaptation. |
+| L5 | 37 | From environmental adaptation to meta-improvement. |
 
 Each level begins with a small set of **featured representative papers**, selected to cover its defining mechanisms and important research landmarks. They are entry points for reading, not quality rankings; the complete catalog remains available in the expandable section below each level.
 
@@ -243,7 +254,7 @@ Each level begins with a small set of **featured representative papers**, select
 
 ## 1. L1 - Autonomy over Improvement Execution <sub><a href="#readme-top">↑ top</a></sub>
 
-The system executes a human-defined improvement procedure and retains accepted results for later tasks or rounds. **220 papers.**
+The system executes a human-defined improvement procedure and retains accepted results for later tasks or rounds. **225 papers.**
 
 ### Featured representative papers
 
@@ -257,7 +268,7 @@ The system executes a human-defined improvement procedure and retains accepted r
 | [Meta-Rewarding Language Models](https://arxiv.org/abs/2407.19594) | Extends AI-feedback training to iterative refinement of the judging signal. |
 
 <details>
-<summary><strong>Browse the full L1 catalog (220 papers)</strong></summary>
+<summary><strong>Browse the full L1 catalog (225 papers)</strong></summary>
 
 ### Table-derived extensions
 
@@ -1366,13 +1377,40 @@ The following additions are explicitly discussed in Table 3 of the survey, which
    ![](https://img.shields.io/badge/-Level--L1-2563eb) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Memory_&_Knowledge-059669)<br>
    *Editorial rationale:* Repair trajectories are scored and retained under a fixed outer update procedure, supplying experience for later vulnerability repairs. *Taxonomy:* L1. *Updated object(s):* 2.1 Experience Memory. [[Code](https://github.com/iSEngLab/Learn-from-Repair-Experience)]
 
+### Independently screened additions (2026-11-29)
+
+1. **ENGRAM: From Agent Experience to Weights through Verified Consolidation**<br>
+   [[Paper](https://arxiv.org/abs/2611.09472)] · arXiv:2611.09472<br>
+   ![](https://img.shields.io/badge/-Level--L1-2563eb) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Model-1d4ed8)<br>
+   *Editorial rationale:* Selected experience trains model adapters; a verification gate decides which records can leave retrieval. *Taxonomy:* L1. *Updated object(s):* 5.1 Model Weights; 2.1 Experience Memory.
+
+1. **Learning by Doing: Autonomously Compiling and Curating Agent Skills from Verified Traces**<br>
+   [[Paper](https://arxiv.org/abs/2611.01386)] · arXiv:2611.01386<br>
+   ![](https://img.shields.io/badge/-Level--L1-2563eb) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Verified traces become versioned skills through separate reflection, curation, and admission stages. *Taxonomy:* L1. *Updated object(s):* 4.4 Skill Library.
+
+1. **From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory**<br>
+   [[Paper](https://arxiv.org/abs/2611.10382)] · arXiv:2611.10382<br>
+   ![](https://img.shields.io/badge/-Level--L1-2563eb) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Memory_&_Knowledge-059669)<br>
+   *Editorial rationale:* Anchor replays source decisions with and without a candidate memory before retaining memories that guide later trajectories; the policy is frozen. *Taxonomy:* L1. *Updated object(s):* 2.1 Experience Memory.
+
+1. **ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents**<br>
+   [[Paper](https://arxiv.org/abs/2611.23588)] · arXiv:2611.23588<br>
+   ![](https://img.shields.io/badge/-Level--L1-2563eb) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Memory_&_Knowledge-059669)<br>
+   *Editorial rationale:* Failure-derived corrections become retrievable memories and consolidated rules; rule updates require held-out accuracy gains, while weights and workflow logic remain fixed. *Taxonomy:* L1. *Updated object(s):* 2.1 Experience Memory.
+
+1. **Self-Upgrading Embodied Agents**<br>
+   [[Paper](https://arxiv.org/abs/2611.31117)] · arXiv:2611.31117<br>
+   ![](https://img.shields.io/badge/-Level--L1-2563eb) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Model-7c3aed)<br>
+   *Editorial rationale:* An embodied agent uses its experience to propose and test a persistent weight edit; the reported retained edit addresses one specific failure mode under a prescribed procedure. *Taxonomy:* L1. *Updated object(s):* 5.1 Model Weights.
+
 </details>
 
 <a id="2-l2---autonomy-over-improvement-strategies"></a>
 
 ## 2. L2 - Autonomy over Improvement Strategies <sub><a href="#readme-top">↑ top</a></sub>
 
-The system chooses how to improve a specified target, while the objective, evaluation criterion, or acceptance rule remains externally specified. **161 papers.**
+The system chooses how to improve a specified target, while the objective, evaluation criterion, or acceptance rule remains externally specified. **185 papers.**
 
 ### Featured representative papers
 
@@ -1387,7 +1425,7 @@ The system chooses how to improve a specified target, while the objective, evalu
 | [AFlow](https://arxiv.org/abs/2410.10762) | Searches code-represented agent workflows with execution feedback. |
 
 <details>
-<summary><strong>Browse the full L2 catalog (161 papers)</strong></summary>
+<summary><strong>Browse the full L2 catalog (185 papers)</strong></summary>
 
 ### Table-derived extensions
 
@@ -2201,13 +2239,135 @@ The following additions are explicitly listed in Table 4, which groups represent
    ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Model-1d4ed8)<br>
    *Editorial rationale:* A skill-guided search loop evolves a domain harness. An adapted reference harness then guides a separate harnessing agent to pass or replace student responses before execution, and supervised fine-tuning transfers accepted behaviors into the target model's weights so the specialized harness is unnecessary at deployment. The task, evaluator, harness-evolution procedure, and training objective remain externally specified. *Updated object(s):* 5.1 Model Weights; 3.6 Harness Implementation / Scaffold Code.
 
+### Independently screened additions (2026-11-29)
+
+1. **VISE: Verifier-Independent Skill Self-Evolution with Feedback from Tool Implementations**<br>
+   [[Paper](https://arxiv.org/abs/2611.32480)] · arXiv:2611.32480<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Tool source code and execution traces identify missing or conflicting instructions and guide skill revisions without task-specific verifiers. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **AGL-SKILL: Coding Harnesses as Agentic Optimizers**<br>
+   [[Paper](https://arxiv.org/abs/2611.31794)] · arXiv:2611.31794<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* A coding agent iteratively optimizes skill instructions using a supplied performance metric across five benchmarks. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents**<br>
+   [[Paper](https://arxiv.org/abs/2611.30139)] · arXiv:2611.30139<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Solver outcomes and development decisions guide revisions to reusable solver-development skills; fresh solvers validate candidate updates. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **STRIDE: Strategy-to-Tactics Retrieval-Guided Skill Disclosure and Evolution for Agentic Reinforcement Learning**<br>
+   [[Paper](https://arxiv.org/abs/2611.28907)] · arXiv:2611.28907<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Retrieval events provide feedback for policy learning and skill-bank evolution under a prescribed training framework. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library; 5.1 Model Weights.
+
+1. **EvoSkill-S1: Evolving Reusable Skills with Genetic-Inspired Operators**<br>
+   [[Paper](https://arxiv.org/abs/2611.22610)] · arXiv:2611.22610<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* An RL-trained evolver applies genetic-inspired operators to reusable skills and selectively retains updates using downstream rewards. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **Program-Aided Patchable Skill Evolution**<br>
+   [[Paper](https://arxiv.org/abs/2611.14019)] · arXiv:2611.14019<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Experience and task feedback guide targeted edits to executable procedures associated with reusable skills. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library; 9.1 Program / Solution Code.
+
+1. **Evolver: Turning Agent Exploration into Evolving Capabilities**<br>
+   [[Paper](https://arxiv.org/abs/2611.07595)] · arXiv:2611.07595<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Structured procedural assets accumulate from exploration and evolve with execution feedback across agent harnesses; base weights remain fixed. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library; 2.1 Experience Memory.
+
+1. **ScienceCUA: Resource-to-Skill Construction and Execution-Guided Skill Evolution for Scientific Computer Use Agents**<br>
+   [[Paper](https://arxiv.org/abs/2611.03238)] · arXiv:2611.03238<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Documentation-derived skills are revised from contrasting trajectories and admitted after repeated validation in scientific software. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **From Local Skills to Long-Horizon Web Tasks: Progressive Skill Exploration for LLM Web Agents**<br>
+   [[Paper](https://arxiv.org/abs/2611.03116)] · arXiv:2611.03116<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Skill discovery and failure-guided expansion form longer chains across rollouts, which are distilled into policy weights. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library; 5.1 Model Weights.
+
+1. **Compile Away Uncertainty: Self-Evolving Agent Skills via Programmatic Compilation**<br>
+   [[Paper](https://arxiv.org/abs/2610.39508)] · arXiv:2610.39508<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* The framework compiles executable skill steps into validated reusable program assets while retaining model reasoning for context-dependent steps. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library; 9.1 Program / Solution Code.
+
+1. **Hierarchical Skill Evolution for Coding Agent**<br>
+   [[Paper](https://arxiv.org/abs/2610.35616)] · arXiv:2610.35616<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* A writer-evaluator loop aggregates coding trajectories into repository-level and cross-repository skills while the coding model stays frozen. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **MultiEvoSkill: Structure-Aware Multi-Agent Skill Evolution for Generalizable Skill Artifacts**<br>
+   [[Paper](https://arxiv.org/abs/2610.34260)] · arXiv:2610.34260<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Multiple agents propose edits to graph-structured skills, with gates for information gain and structural correctness. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **Forging More Tasks into Better Harnesses: Agentic Harness Evolution via Successive Scale Racing**<br>
+   [[Paper](https://arxiv.org/abs/2610.28815)] · arXiv:2610.28815<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* Successive Scale Racing selects combinations of task evidence and compares candidate harnesses under a limited validation budget. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow.
+
+1. **Which Agent's Skill Should Change? Group-Relative Credit Assignment for Evolving Multi-Agent Teams**<br>
+   [[Paper](https://arxiv.org/abs/2610.27227)] · arXiv:2610.27227<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Repeated team executions supply comparative credit for agent-skill pairs, directing reusable skill updates. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **Self-Evolving Agentic Workflows via Semantic Decomposition of Complex Tasks**<br>
+   [[Paper](https://arxiv.org/abs/2611.01840)] · arXiv:2611.01840<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* Execution feedback revises decomposed reusable procedures, with model calls or code used according to the subtask. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow.
+
+1. **Harnesses That Improve Themselves: A Unifying Framework for Self-Improving Agent Harnesses**<br>
+   [[Paper](https://arxiv.org/abs/2611.22299)] · arXiv:2611.22299<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* A modular loop diagnoses runtime failures, proposes patches, validates candidates and deploys harness updates under fixed gates. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow.
+
+1. **Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills**<br>
+   [[Paper](https://arxiv.org/abs/2611.25429)] · arXiv:2611.25429<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Instruction-level coverage guides revisions to reusable skills, with a maintained strategy library and fixed external task evaluations. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts**<br>
+   [[Paper](https://arxiv.org/abs/2611.03868)] · arXiv:2611.03868<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* Trajectory selection and analysis guide revisions to a shared-context agent harness; the evolved harness is frozen for an unseen benchmark. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow.
+
+1. **MemCodex: Self-Programming Hierarchical Memory for Language Agents**<br>
+   [[Paper](https://arxiv.org/abs/2609.39765)] · arXiv:2609.39765<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Memory_&_Knowledge-059669)<br>
+   *Editorial rationale:* Program evolution rewrites memory-layer construction, retrieval and routing under an externally defined search and evaluation process. *Taxonomy:* L2. *Updated object(s):* 2.1 Experience Memory; 3.4 Harness / Workflow.
+
+1. **Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses**<br>
+   [[Paper](https://arxiv.org/abs/2610.15150)] · arXiv:2610.15150<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* Multi-objective evolutionary search retains and composes general and benchmark-specific harness designs under specified objectives. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow.
+
+1. **Self-Evolving Coding Agents via Harness-Policy Optimization**<br>
+   [[Paper](https://arxiv.org/abs/2610.22791)] · arXiv:2610.22791<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* Self-HPO alternates failure-guided harness search with policy reinforcement learning; hard training tasks guide the next search while the outer protocol remains specified. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow; 5.1 Model Weights.
+
+1. **Evo²: Evolving the Evolver through Weight-Harness Co-Evolution**<br>
+   [[Paper](https://arxiv.org/abs/2610.13025)] · arXiv:2610.13025<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* A proposer and reflector revise harnesses, and edit outcomes train both roles; the co-evolution pipeline and objectives remain externally defined. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow; 5.1 Model Weights.
+
+1. **Selm: Self-Evolving Library Management for Multi-Skill Agent Optimization**<br>
+   [[Paper](https://arxiv.org/abs/2610.24630)] · arXiv:2610.24630<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Utility-aware retrieval, targeted updates and lifecycle controls manage a reusable skill library across tasks under a fixed management scheme. *Taxonomy:* L2. *Updated object(s):* 4.4 Skill Library.
+
+1. **Reglos: A Self-Evolving Personal Memory Agent with Recursive Self-Improvement**<br>
+   [[Paper](https://arxiv.org/abs/2611.06049)] · arXiv:2611.06049<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
+   *Editorial rationale:* A coding agent proposes harness patches from failure traces and a critic screens them; the study tests generalization to unseen users. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow; 2.1 Experience Memory.
+
 </details>
 
 <a id="3-l3---autonomy-over-future-learning-experience"></a>
 
 ## 3. L3 - Autonomy over Future Learning Experience <sub><a href="#readme-top">↑ top</a></sub>
 
-The learner's evolving state influences the experience, task, or curriculum acquired next. **65 papers.**
+The learner's evolving state influences the experience, task, or curriculum acquired next. **68 papers.**
 
 ### Featured representative papers
 
@@ -2221,7 +2381,7 @@ The learner's evolving state influences the experience, task, or curriculum acqu
 | [SIMA 2](https://arxiv.org/abs/2512.04797) | Uses Gemini to generate tasks and rewards so the agent can autonomously learn skills in a new virtual environment. |
 
 <details>
-<summary><strong>Browse the full L3 catalog (65 papers)</strong></summary>
+<summary><strong>Browse the full L3 catalog (68 papers)</strong></summary>
 
 ### Table-derived extension
 
@@ -2553,13 +2713,30 @@ Table 5 identifies the following learner-conditioned future-experience loop, com
    ![](https://img.shields.io/badge/-Level--L3-d97706) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Model-1d4ed8)  
    *Taxonomy:* L3. *Updated object(s):* 5.1 Model Weights; 8.2 Task Generator.
 
+### Independently screened additions (2026-11-29)
+
+1. **What to Practice Next? Latent Profile-Guided Task Selection for Skill-Evolving LLM Agents**<br>
+   [[Paper](https://arxiv.org/abs/2611.18818)] · arXiv:2611.18818<br>
+   ![](https://img.shields.io/badge/-Level--L3-d97706) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Data_&_Environment-ca8a04)<br>
+   *Editorial rationale:* Inferred skill profiles and uncertainty guide which tasks receive the next practice budget as the learner changes. *Taxonomy:* L3. *Updated object(s):* 8.2 Task / Curriculum.
+
+1. **GRADUS: Discovering and Recovering Agent Lessons from the Environment's Latent Syllabus**<br>
+   [[Paper](https://arxiv.org/abs/2610.27781)] · arXiv:2610.27781<br>
+   ![](https://img.shields.io/badge/-Level--L3-d97706) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Data_&_Environment-ca8a04)<br>
+   *Editorial rationale:* Corpus feedback guides composition of environment-grounded tasks and recovery of difficult verified training examples. *Taxonomy:* L3. *Updated object(s):* 8.2 Task / Curriculum.
+
+1. **AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents**<br>
+   [[Paper](https://arxiv.org/abs/2610.20474)] · arXiv:2610.20474<br>
+   ![](https://img.shields.io/badge/-Level--L3-d97706) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Data_&_Environment-ca8a04)<br>
+   *Editorial rationale:* The agent identifies unreliable substeps, collects demonstrations and tests their utility before training a specialist; accumulated experience guides later data collection. *Taxonomy:* L3. *Updated object(s):* 8.1 Experience Data; 5.1 Model Weights.
+
 </details>
 
 <a id="4-l4---autonomy-in-deployment-and-environmental-adaptation"></a>
 
 ## 4. L4 - Autonomy in Deployment and Environmental Adaptation <sub><a href="#readme-top">↑ top</a></sub>
 
-Reusable memory, skills, or deployed agent components persistently alter later behavior within a fixed improvement process. **45 papers.**
+Reusable memory, skills, or deployed agent components persistently alter later behavior within a fixed improvement process. **50 papers.**
 
 ### Featured representative papers
 
@@ -2573,7 +2750,7 @@ Reusable memory, skills, or deployed agent components persistently alter later b
 | [ENPIRE](https://arxiv.org/abs/2606.19980) | Applies agentic self-improvement to robot policies in real-world deployment. |
 
 <details>
-<summary><strong>Browse the full L4 catalog (45 papers)</strong></summary>
+<summary><strong>Browse the full L4 catalog (50 papers)</strong></summary>
 
 ### Table-derived extensions
 
@@ -2805,13 +2982,40 @@ The following additions are explicitly discussed in Table 6 under trajectory dis
    ![](https://img.shields.io/badge/-Level--L4-059669) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-2563eb)  
    *Taxonomy:* L4. *Updated object(s):* 4.4 Skill Library; 2.2 Knowledge Memory.
 
+### Independently screened additions (2026-11-29)
+
+1. **EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection**<br>
+   [[Paper](https://arxiv.org/abs/2611.27797)] · arXiv:2611.27797<br>
+   ![](https://img.shields.io/badge/-Level--L4-0f766e) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* An explorer, diagnoser and validator revise reusable tool-use skills from embodied trajectories; candidate changes require fresh-session validation. *Taxonomy:* L4. *Updated object(s):* 4.4 Skill Library.
+
+1. **Epi: Towards a Persistent, Self-Improving Agent for Autonomous Research**<br>
+   [[Paper](https://arxiv.org/abs/2610.24944)] · arXiv:2610.24944<br>
+   ![](https://img.shields.io/badge/-Level--L4-0f766e) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Memory_&_Knowledge-059669)<br>
+   *Editorial rationale:* Research history and hierarchical memory persist across sessions to guide future investigations under a fixed verifier. *Taxonomy:* L4. *Updated object(s):* 2.1 Experience Memory; 3.4 Harness / Workflow.
+
+1. **SEAR: Self-Evolving Agentic Robotics**<br>
+   [[Paper](https://arxiv.org/abs/2610.18792)] · arXiv:2610.18792<br>
+   ![](https://img.shields.io/badge/-Level--L4-0f766e) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Robot agents retain tested control code, skills and memories across tasks; experiments distinguish transfer from repeated attempts and report limits on novel physical scenes. *Taxonomy:* L4. *Updated object(s):* 4.4 Skill Library; 2.1 Experience Memory.
+
+1. **EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence**<br>
+   [[Paper](https://arxiv.org/abs/2610.18867)] · arXiv:2610.18867<br>
+   ![](https://img.shields.io/badge/-Level--L4-0f766e) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Tools_&_Skills-0891b2)<br>
+   *Editorial rationale:* Physical feedback is distilled into reusable code skills and diagnostic lessons, then frozen for use by agents in unseen scenes. *Taxonomy:* L4. *Updated object(s):* 4.4 Skill Library; 2.1 Experience Memory.
+
+1. **EvolveMAS: A Unified Self-Evolution Framework for Decentralized Multi-Agent Systems**<br>
+   [[Paper](https://arxiv.org/abs/2610.34450)] · arXiv:2610.34450<br>
+   ![](https://img.shields.io/badge/-Level--L4-0f766e) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Memory_&_Knowledge-059669)<br>
+   *Editorial rationale:* Agents distill partner profiles and interaction strategies from episodes for reuse in later multi-agent interactions without updating model weights. *Taxonomy:* L4. *Updated object(s):* 2.1 Experience Memory.
+
 </details>
 
 <a id="5-l5---from-environmental-adaptation-to-meta-improvement"></a>
 
 ## 5. L5 - From Environmental Adaptation to Meta-Improvement <sub><a href="#readme-top">↑ top</a></sub>
 
-The system improves the mechanism that produces future improvements, including search, evaluation, and research-control policies. **34 papers.**
+The system improves the mechanism that produces future improvements, including search, evaluation, and research-control policies. **37 papers.**
 
 <div align="center">
   <img src="./assets/rsi-l4-l5-meta-improvement.png" width="100%" alt="Comparison of L4 environmental adaptation and L5 recursive meta-improvement. L5 revises and validates the improvement process inherited by successor systems under external human mission, safety, evaluation, and acceptance constraints.">
@@ -2833,7 +3037,24 @@ The system improves the mechanism that produces future improvements, including s
 | [The Red Queen Gödel Machine](https://arxiv.org/abs/2606.26294) | Co-evolves agents and evaluators, making the improvement criterion part of the meta-level loop. |
 
 <details>
-<summary><strong>Browse the full L5 catalog (34 papers)</strong></summary>
+<summary><strong>Browse the full L5 catalog (37 papers)</strong></summary>
+
+### Independently screened additions (2026-11-29)
+
+1. **When the Critic Falls Behind: Co-Evolving Rubrics and Harnesses for Continual Agent Self-Improvement**<br>
+   [[Paper](https://arxiv.org/abs/2610.36826)] · arXiv:2610.36826<br>
+   ![](https://img.shields.io/badge/-Level--L5-be123c) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Evaluator_&_Feedback-a21caf)<br>
+   *Editorial rationale:* Rubric criteria are reassessed from trajectories and direct subsequent harness revisions while the task objective remains fixed. *Taxonomy:* L5. *Updated object(s):* 7.2 Reward / Fitness; 3.4 Harness / Workflow.
+
+1. **Skill∞: Recursive Self-Improvement for Agent Skill Optimization**<br>
+   [[Paper](https://arxiv.org/abs/2610.35434)] · arXiv:2610.35434<br>
+   ![](https://img.shields.io/badge/-Level--L5-be123c) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Full--system_%2F_Co--evolution-be123c)<br>
+   *Editorial rationale:* A reusable meta-skill governs task-skill optimization and is itself revised through the same agent-led procedure. *Taxonomy:* L5. *Updated object(s):* 10.3 Improvement-loop / Meta-RSI; 4.4 Skill Library.
+
+1. **Evaluation-Free Recursive Self-Improvement for Coding Agents**<br>
+   [[Paper](https://arxiv.org/abs/2611.21056)] · arXiv:2611.21056<br>
+   ![](https://img.shields.io/badge/-Level--L5-be123c) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Full--system_%2F_Co--evolution-be123c)<br>
+   *Editorial rationale:* ELITE integrates complementary code modifications into successive agent implementations; evolution uses structural and operational checks rather than downstream task evaluations, under a fixed outer protocol. *Taxonomy:* L5. *Updated object(s):* 10.3 Improvement-loop / Meta-RSI; 9.1 Program / Solution Code.
 
 ### Table-derived extensions
 
@@ -3049,7 +3270,7 @@ If you find this repository or its taxonomy useful, please cite the companion su
 
 ## Data Provenance and Validation <sub><a href="#readme-top">↑ top</a></sub>
 
-This document combines a 491-paper per-paper taxonomy dataset with 28 additional works selected from the survey's representative Tables 3-7 on 2026-09-11, plus five independently screened papers added between 2026-09-24 and 2026-09-29 and EvoRepair added on 2026-11-03. The baseline dataset records a title, arXiv ID, primary level, boundary classification, detailed rationale, and updated-object code(s) for every paper. The 28 extensions retain the table-derived rationale; the later additions record their editorial rationales separately. Authors and venue metadata are not inferred for catalog entries.
+This document combines a 491-paper per-paper taxonomy dataset with 28 additional works selected from the survey's representative Tables 3-7 on 2026-09-11, plus five independently screened papers added between 2026-09-24 and 2026-09-29, EvoRepair added on 2026-11-03, and 40 papers independently screened on 2026-11-29. The baseline dataset records a title, arXiv ID, primary level, boundary classification, detailed rationale, and updated-object code(s) for every paper. The 28 extensions retain the table-derived rationale; the later additions record their editorial rationales separately. Authors and venue metadata are not inferred for catalog entries.
 
 Catalog integrity checks:
 
@@ -3060,8 +3281,11 @@ Catalog integrity checks:
 - The independently screened [Harness-Zero paper](https://arxiv.org/abs/2609.24974) has a stable arXiv identifier and is classified as L2 because a skill-guided search loop evolves a domain harness under externally specified tasks, evaluators, and training objectives before the accepted behavior is distilled into model weights.
 - The independently screened [Meta Context Engineering paper](https://proceedings.mlr.press/v306/ye26g.html) has a stable arXiv identifier and is classified as L5 because its outer loop evolves an executable skill that governs how the inner loop produces and improves later context artifacts, while the validation objective and outer search protocol remain fixed.
 - The independently screened [EvoRepair paper](https://arxiv.org/abs/2605.30105) is classified as L1 because quality-scored repair experience is retained across vulnerabilities while the outer update procedure remains fixed.
-- **0** duplicate arXiv IDs and **0** duplicate titles were found across the 525 entries.
+- The independently screened [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117) and [ELITE](https://arxiv.org/abs/2611.21056) are classified as L1 and L5, respectively, based on their retained weight edit and evolved coding-agent implementations.
+- **0** duplicate arXiv IDs and **0** duplicate titles were found across the 565 entries.
 - All IDs match the arXiv identifier pattern `YYMM.NNNNN` (or its four-digit predecessor form).
 - Baseline source labels are preserved rather than inferred from keyword matching. Keyword-only screening would incorrectly omit lower-level but in-scope work such as automatic prompt search.
 
-The per-paper taxonomy dataset remains the authoritative record for the 491-paper baseline. The 28 extensions came from the survey's chapter tables; GPTSwarm, Dream-RSI, AIDE², Harness-Zero, Meta Context Engineering, and EvoRepair were reviewed against the same inclusion and classification criteria using their primary papers. Aggregate visualizations should not be used to reconstruct individual paper metadata.
+The 38 further papers added on 2026-11-29 are independently screened against the primary arXiv records and carry individual editorial rationales in the catalog.
+
+The per-paper taxonomy dataset remains the authoritative record for the 491-paper baseline. The 28 extensions came from the survey's chapter tables; GPTSwarm, Dream-RSI, AIDE², Harness-Zero, Meta Context Engineering, EvoRepair, Self-Upgrading Embodied Agents, and ELITE were reviewed against the same inclusion and classification criteria using their primary papers. Aggregate visualizations should not be used to reconstruct individual paper metadata.
