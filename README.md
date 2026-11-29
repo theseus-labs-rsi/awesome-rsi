@@ -7,7 +7,7 @@
 <strong>A taxonomy-first, auditable map of recursive self-improvement research.</strong>
 
 <p>
-  <a href="#paper-catalog"><img alt="Papers" src="https://img.shields.io/badge/papers-565-2563eb?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Papers" src="https://img.shields.io/badge/papers-567-2563eb?style=flat-square"></a>
   <a href="https://arxiv.org/abs/2609.11873"><img alt="Companion survey" src="https://img.shields.io/badge/Companion%20Survey-arXiv%3A2609.11873-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white"></a>
   <a href="#taxonomy-at-a-glance"><img alt="Taxonomy" src="https://img.shields.io/badge/taxonomy-L1--L5-7c3aed?style=flat-square"></a>
 </p>
@@ -59,7 +59,7 @@ Use this repository according to the question you are trying to answer. The full
 
 ## Latest Updates <sub><a href="#readme-top">↑ top</a></sub>
 
-This section logs material updates to this repository, including new source-verified research, industry coverage, and curation. It is editorially separate from the 565-paper taxonomy, so a release, project page, or repository update is never presented as a peer-reviewed paper by default.
+This section logs material updates to this repository, including new source-verified research, industry coverage, and curation. It is editorially separate from the 567-paper taxonomy, so a release, project page, or repository update is never presented as a peer-reviewed paper by default.
 
 1. **2026-11-29 — Recent self-improvement papers added:** Added [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117) to [L1](#1-l1---autonomy-over-improvement-execution) and [ELITE](https://arxiv.org/abs/2611.21056) to [L5](#5-l5---from-environmental-adaptation-to-meta-improvement), alongside 38 further independently screened papers on memory, skills, harness evolution and embodied agents, with classification boundaries noted in their entries.
    ![](https://img.shields.io/badge/-Repository-475569) ![](https://img.shields.io/badge/-Research-2563eb)
@@ -171,7 +171,7 @@ The survey introduces the Headroom-Closed Index (HCI), develops the RSI roadmap 
 
 ## Scope and Relevance Decision <sub><a href="#readme-top">↑ top</a></sub>
 
-**The 491 baseline papers, 28 table-derived extensions, and 46 independently screened additions in this collection are retained as RSI-related under the L1-L5 taxonomy.** The taxonomy intentionally includes bounded forms and precursors:
+**The 491 baseline papers, 28 table-derived extensions, and 48 independently screened additions in this collection are retained as RSI-related under the L1-L5 taxonomy.** The taxonomy intentionally includes bounded forms and precursors:
 
 - **L1 - Autonomy over Improvement Execution:** the system executes a human-defined improvement procedure, and its accepted results persist into later tasks or rounds.
 - **L2 - Autonomy over Improvement Strategies:** the system chooses how to improve a specified target, while the objective, evaluation criterion, or acceptance rule remains external.
@@ -225,7 +225,7 @@ Blue, purple, orange, green, and red encode L1 through L5. Target colors disting
 | Level | Papers | Interpretation |
 | --- | ---: | --- |
 | L1 | 225 | Autonomy over improvement execution. |
-| L2 | 185 | Autonomy over improvement strategies. |
+| L2 | 187 | Autonomy over improvement strategies. |
 | L3 | 68 | Autonomy over future learning experience. |
 | L4 | 50 | Autonomy in deployment and environmental adaptation. |
 | L5 | 37 | From environmental adaptation to meta-improvement. |
@@ -1410,7 +1410,7 @@ The following additions are explicitly discussed in Table 3 of the survey, which
 
 ## 2. L2 - Autonomy over Improvement Strategies <sub><a href="#readme-top">↑ top</a></sub>
 
-The system chooses how to improve a specified target, while the objective, evaluation criterion, or acceptance rule remains externally specified. **185 papers.**
+The system chooses how to improve a specified target, while the objective, evaluation criterion, or acceptance rule remains externally specified. **187 papers.**
 
 ### Featured representative papers
 
@@ -1425,7 +1425,7 @@ The system chooses how to improve a specified target, while the objective, evalu
 | [AFlow](https://arxiv.org/abs/2410.10762) | Searches code-represented agent workflows with execution feedback. |
 
 <details>
-<summary><strong>Browse the full L2 catalog (185 papers)</strong></summary>
+<summary><strong>Browse the full L2 catalog (187 papers)</strong></summary>
 
 ### Table-derived extensions
 
@@ -2361,6 +2361,16 @@ The following additions are explicitly listed in Table 4, which groups represent
    ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--Harness_%2F_Workflow-0f766e)<br>
    *Editorial rationale:* A coding agent proposes harness patches from failure traces and a critic screens them; the study tests generalization to unseen users. *Taxonomy:* L2. *Updated object(s):* 3.4 Harness / Workflow; 2.1 Experience Memory.
 
+1. **AutoSR: Automatic Symbolic Regression by Searching Research States**<br>
+   [[Paper](https://arxiv.org/abs/2608.16876)] · arXiv:2608.16876<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--External_Artifact-4f46e5)<br>
+   *Editorial rationale:* Each research state couples a candidate equation with its reasoning, computational probes and independent review. Proposer and reviewer agents develop these states under progressive-widening MCTS, and the retained record shapes later proposals; the benchmark data stay fixed. *Taxonomy:* L2. *Updated object(s):* 9.3 External Artifact; 2.1 Experience Memory. [[Code](https://github.com/AutoResearch-Factory/AutoSR)]
+
+1. **AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search**<br>
+   [[Paper](https://arxiv.org/abs/2608.11250)] · arXiv:2608.11250<br>
+   ![](https://img.shields.io/badge/-Level--L2-7c3aed) ![](https://img.shields.io/badge/-In_scope--RSI-16a34a) ![](https://img.shields.io/badge/-Target--External_Artifact-4f46e5)<br>
+   *Editorial rationale:* Search runs over frozen research artifacts: hypotheses, executable expressions, platform evidence, rationales and review status. A fresh-context adversarial reviewer re-executes candidates and can veto them, and a pending-aware allocator splits the parallel evaluation budget. WorldQuant BRAIN supplies the external checks. *Taxonomy:* L2. *Updated object(s):* 9.3 External Artifact; 2.1 Experience Memory. [[Code](https://github.com/AutoResearch-Factory/AgonAlpha)]
+
 </details>
 
 <a id="3-l3---autonomy-over-future-learning-experience"></a>
@@ -3270,7 +3280,7 @@ If you find this repository or its taxonomy useful, please cite the companion su
 
 ## Data Provenance and Validation <sub><a href="#readme-top">↑ top</a></sub>
 
-This document combines a 491-paper per-paper taxonomy dataset with 28 additional works selected from the survey's representative Tables 3-7 on 2026-09-11, plus five independently screened papers added between 2026-09-24 and 2026-09-29, EvoRepair added on 2026-11-03, and 40 papers independently screened on 2026-11-29. The baseline dataset records a title, arXiv ID, primary level, boundary classification, detailed rationale, and updated-object code(s) for every paper. The 28 extensions retain the table-derived rationale; the later additions record their editorial rationales separately. Authors and venue metadata are not inferred for catalog entries.
+This document combines a 491-paper per-paper taxonomy dataset with 28 additional works selected from the survey's representative Tables 3-7 on 2026-09-11, plus five independently screened papers added between 2026-09-24 and 2026-09-29, EvoRepair added on 2026-11-03, and 42 papers independently screened on 2026-11-29. The baseline dataset records a title, arXiv ID, primary level, boundary classification, detailed rationale, and updated-object code(s) for every paper. The 28 extensions retain the table-derived rationale; the later additions record their editorial rationales separately. Authors and venue metadata are not inferred for catalog entries.
 
 Catalog integrity checks:
 
@@ -3282,10 +3292,11 @@ Catalog integrity checks:
 - The independently screened [Meta Context Engineering paper](https://proceedings.mlr.press/v306/ye26g.html) has a stable arXiv identifier and is classified as L5 because its outer loop evolves an executable skill that governs how the inner loop produces and improves later context artifacts, while the validation objective and outer search protocol remain fixed.
 - The independently screened [EvoRepair paper](https://arxiv.org/abs/2605.30105) is classified as L1 because quality-scored repair experience is retained across vulnerabilities while the outer update procedure remains fixed.
 - The independently screened [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117) and [ELITE](https://arxiv.org/abs/2611.21056) are classified as L1 and L5, respectively, based on their retained weight edit and evolved coding-agent implementations.
-- **0** duplicate arXiv IDs and **0** duplicate titles were found across the 565 entries.
+- The independently screened [AutoSR](https://arxiv.org/abs/2608.16876) and [AgonAlpha](https://arxiv.org/abs/2608.11250) papers are classified as L2 because agents choose how to extend retained research records, while the benchmark data and the external evaluation platform stay fixed.
+- **0** duplicate arXiv IDs and **0** duplicate titles were found across the 567 entries.
 - All IDs match the arXiv identifier pattern `YYMM.NNNNN` (or its four-digit predecessor form).
 - Baseline source labels are preserved rather than inferred from keyword matching. Keyword-only screening would incorrectly omit lower-level but in-scope work such as automatic prompt search.
 
-The 38 further papers added on 2026-11-29 are independently screened against the primary arXiv records and carry individual editorial rationales in the catalog.
+The 40 further papers added on 2026-11-29 are independently screened against the primary arXiv records and carry individual editorial rationales in the catalog.
 
 The per-paper taxonomy dataset remains the authoritative record for the 491-paper baseline. The 28 extensions came from the survey's chapter tables; GPTSwarm, Dream-RSI, AIDE², Harness-Zero, Meta Context Engineering, EvoRepair, Self-Upgrading Embodied Agents, and ELITE were reviewed against the same inclusion and classification criteria using their primary papers. Aggregate visualizations should not be used to reconstruct individual paper metadata.
