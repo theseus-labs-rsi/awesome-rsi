@@ -147,7 +147,7 @@ The full catalog is designed for reference, but these short routes provide a fas
 | **Understand the field map** | Start with the [companion survey](https://arxiv.org/abs/2609.11873), then read the [improvement-loop anatomy](#rsi-improvement-loop-anatomy) and the [L1-L5 overview](#taxonomy-at-a-glance). |
 | **Study persistent agent improvement** | Read [Voyager](https://arxiv.org/abs/2305.16291) for reusable skills and automatic curricula, then browse [L3](#3-l3---autonomy-over-future-learning-experience) and [L4](#4-l4---autonomy-in-deployment-and-environmental-adaptation). |
 | **Study recursive meta-improvement** | Read [Darwin Gödel Machine](https://arxiv.org/abs/2505.22954) and [Gödel Agent](https://arxiv.org/abs/2410.04444), then browse [L5](#5-l5---from-environmental-adaptation-to-meta-improvement). |
-| **Compare agent self-improvement surveys** | Read this repository's [companion survey](https://arxiv.org/abs/2609.11873) alongside [*Self-Improvements in Modern Agentic Systems*](https://arxiv.org/abs/2607.13104), which organizes updates to model parameters and agent scaffolds. |
+| **Compare agent self-improvement surveys** | Read this repository's [companion survey](https://arxiv.org/abs/2609.11873) alongside [*Self-Improvements in Modern Agentic Systems*](https://arxiv.org/abs/2607.13104), which organizes updates to model parameters and agent scaffolds. For guidance on testing whether a revised improver produces better successors under matched budgets, see [*Diving into Reliable Self-Evolving Agents*](https://doi.org/10.20944/preprints202609.0913.v1), Section 6.3. |
 
 ### Evaluation and limitations of self-evolving agents
 
