@@ -166,6 +166,8 @@ These studies examine self-evolution rather than propose an additional cataloged
 - [Self-Evolving Agents Can Repair Failures but Struggle to Generalize from Them](https://arxiv.org/abs/2610.22984) studies failure-only evolution and finds a gap between repairing observed failures and generalizing to unseen tasks.
 - [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858) evaluates existing methods under shifting task streams and reports stability and interference problems.
 - [EvoLink-Bench](https://arxiv.org/abs/2611.34400) proposes long-horizon interdependent task streams for evaluating self-evolving agents.
+- [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610) codes 114 studies and finds that evidence for repeatable loops and improved improvers is much less common than product evaluation.
+- [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369) analyzes four generations of recursive collective intelligence, separating gains in information sharing from stable conditional reasoning on HiddenBench. [[Code and data](https://github.com/dgtql/rci-learning-to-share)]
 
 <a id="companion-survey"></a>
 
