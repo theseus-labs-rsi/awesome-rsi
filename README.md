@@ -156,7 +156,7 @@ The full catalogs under [`catalog/`](./catalog/L1.md) are designed for reference
 | **Study persistent agent improvement** | Read [Voyager](https://arxiv.org/abs/2305.16291) for reusable skills and automatic curricula, then browse [L3](#3-l3---autonomy-over-future-learning-experience) and [L4](#4-l4---autonomy-in-deployment-and-environmental-adaptation). |
 | **Study recursive meta-improvement** | Read [Darwin Gödel Machine](https://arxiv.org/abs/2505.22954), [Gödel Agent](https://arxiv.org/abs/2410.04444), and [HyperAgents](https://arxiv.org/abs/2603.19461v2), then inspect [L5](#5-l5---from-environmental-adaptation-to-meta-improvement) and its [controlled comparisons](#l5-controlled-comparisons). |
 | **Evaluate claims and loop safety** | Browse [Benchmarks, Audits, and Safety References](./docs/benchmarks-and-governance.md) and [Supporting Studies](./catalog/supporting.md). |
-| **Compare agent self-improvement surveys** | Read our [companion survey](https://arxiv.org/abs/2609.11873) alongside [*Self-Improvements in Modern Agentic Systems*](https://arxiv.org/abs/2607.13104), which organizes updates to model parameters and agent scaffolds. |
+| **Compare agent self-improvement surveys** | Read our [companion survey](https://arxiv.org/abs/2609.11873) alongside [*Self-Improvements in Modern Agentic Systems*](https://arxiv.org/abs/2607.13104), which organizes updates to model parameters and agent scaffolds. For guidance on testing whether a revised improver produces better successors under matched budgets, see [*Diving into Reliable Self-Evolving Agents*](https://doi.org/10.20944/preprints202609.0913.v1), Section 6.3. |
 
 ### Evaluation and limitations of self-evolving agents
 
